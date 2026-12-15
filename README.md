@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Tech Stack](https://skillicons.dev/icons?i=js,php,python,docker,html,css)
+
 <!--
 **eleven-eleven-eleven/eleven-eleven-eleven** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
